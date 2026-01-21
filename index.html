@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Palette Creator</title>
+    <link rel="icon" type="image/png" href="123.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="container">
+        <h1>Color Palette Creator</h1>
+        <p class="subtitle">Click any color to copy its hex code</p>
+        
+        <div class="palette" id="palette"></div>
+        
+        <div class="controls">
+            <button class="btn-generate" onclick="generatePalette()">Generate New Palette</button>
+            <button class="btn-export" onclick="exportPalette()">Export CSS</button>
+        </div>
+    </div>
+
+    <div class="notification" id="notification">Copied to clipboard!</div>
+    <script src="main.js"></script>
+</body>
+</html>
